@@ -8,7 +8,7 @@
 - Intermediate Completed
 - B.Tech 1st Year
 ## Personal Details
-**Name:** N.Vaishnavi
+**Name:** N.Vaishnavi<br>
 **Age:** 18
 ## Projects
 - AI Robotics 
